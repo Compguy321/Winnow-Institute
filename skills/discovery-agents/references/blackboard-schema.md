@@ -87,6 +87,19 @@ simply absent from their filtered view.
     "est_cost": "...",
     "est_duration": "..."
   },
+  "funding": {
+    "entries": [
+      {"funder": "...", "mechanism": "...", "tier": "pilot | full | neither",
+       "award_size": "...", "deadlines": "...", "eligibility": "...",
+       "fit": "...", "misfit": "...", "sources": ["..."], "checked": "YYYY-MM-DD"}
+    ],
+    "loi_skeleton": "path or null",
+    "application_drafts": [
+      {"funder": "...", "mechanism": "...", "file": "...",
+       "status": "draft", "checked": "YYYY-MM-DD"}
+    ],
+    "notes": "..."
+  },
   "reviews": [
     {"gate": "triage | pre_handoff | escalation | publication",
      "reviewer_role": "user | domain_expert | panel",

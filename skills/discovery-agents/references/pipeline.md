@@ -48,10 +48,26 @@ Cutoffs apply only in explicitly declared backtest mode.
                    auto-advance top-M by net EV to protocol stage.
 10. PROTOCOL ..... reads: triaged proposals; writes: protocol{}.
 11. GATE 2 ....... human pre-handoff approval per protocol (approve/reject/revise).
-12. LIAISON ...... reads: approved; writes: digest/ (personal-digest mode:
-                   top-N by net EV, default N=5) or handoff packets
-                   (institute mode — future).
-13. GATE 4 ....... human publication approval before anything goes public.
+12. FUNDING FINDER reads: approved proposals (protocol + cost tiers);
+                   writes: funding{} + outreach/funding-map.md (+ LOI
+                   skeleton for the best-fit funder). Runs only after
+                   Gate 2, once design and cost are known. Seed (Stage 0
+                   pilot) and full-trial tiers matched separately.
+                   Output enters the outreach packet only after Gate 4
+                   review.
+13. APPLICATION DRAFTER reads: approved proposals + funding map; writes:
+                   outreach/<funder>-application-draft.md + an entry in
+                   funding.application_drafts[]. Runs ONLY when the human
+                   selects a funder. Prepares the draft in the funder's
+                   required format; never submits, uploads, or contacts
+                   the funder. Output enters the outreach packet only
+                   after Gate 4 review.
+14. LIAISON ...... reads: approved (+ funding map when present); writes:
+                   digest/ (personal-digest mode: top-N by net EV,
+                   default N=5) or handoff packets (institute mode —
+                   future). Includes the funding map in the outreach
+                   packet when one exists.
+15. GATE 4 ....... human publication approval before anything goes public.
 ```
 
 ## Role separation

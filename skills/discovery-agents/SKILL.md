@@ -12,10 +12,10 @@ human reviewer holding every gate.
 
 ## Workflow
 
-Two modes. **Batch** (new hypotheses): run the 13 pipeline stages in order —
+Two modes. **Batch** (new hypotheses): run the 15 pipeline stages in order —
 Scout → Leakage Check (backtest only) → Generator → Safety Screen → Prior-Art
 Screen → Critic → Verifier → Ranker → **Gate 1 Triage (human)** → Protocol
-Writer → **Gate 2 Pre-handoff (human)** → Liaison → **Gate 4 Publication
+Writer → **Gate 2 Pre-handoff (human)** → Funding Finder → Application Drafter → Liaison → **Gate 4 Publication
 (human)**. **Score-my-idea** (user's hypothesis): Intake (user confirms the
 structuring — Gate 0) → Safety Screen → Screen → Critic → Verifier → Ranker →
 feedback report.

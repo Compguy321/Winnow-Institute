@@ -35,7 +35,7 @@ covered under **How to use it**, below.
 
 ## How it works
 
-Ten roles, one append-only blackboard, strict role separation (each agent works
+Twelve roles, one append-only blackboard, strict role separation (each agent works
 from its brief and the record sections its job needs), and four human gates:
 
 | Stage | Role | Job |
@@ -48,6 +48,8 @@ from its brief and the record sections its job needs), and four human gates:
 | Verifier | Independent fact-checker | Checks every atomic claim against primary sources, with cited provenance for every verdict |
 | Ranker | Scorer | Knockout gates, then net expected value — estimated in field-native units, ranked in QALY-equivalents |
 | Protocol Writer | Experimentalist | Turns survivors into falsifiable protocols |
+| Funding Finder | Funding mapper | Maps funding sources for an approved proposal — pilot and full-trial tiers separately, with honest fit and misfit, deadlines, and a draft LOI skeleton for the best fit |
+| Application Drafter | Grant draft preparer | Prepares a full application draft for a funder the human selects, in the funder's format — and never submits, uploads, or contacts the funder |
 | Liaison | Delivery | Digests and handoff packets |
 | Coordinator | Orchestrator | Runs the pipeline, enforces contracts, brings human gates |
 
@@ -64,6 +66,27 @@ criteria**: the exact result that would kill the hypothesis.
 Safety is two-tier: categorical exclusions (WMD enablement, information
 hazards, non-consensual human experiments, uncontained self-replicating
 agents) close a proposal immediately; negative net EV is an automatic nogo.
+
+## What's new in v1.1.0 (December 2026)
+
+Two new roles close the gap between an approved protocol and a funded trial —
+funding was the binding constraint in our first live runs:
+
+- **Funding Finder** (new stage, after Gate 2): for an approved proposal, maps
+  funding sources for the pilot and full-trial tiers separately, with honest
+  fit *and* misfit, deadlines checked against live primary sources, and the
+  institutional-PI problem stated outright. It also drafts an LOI skeleton for
+  the best-fit funder. It maps money; it does not create it, and it never
+  contacts a funder.
+- **Application Drafter** (new stage, after the Funding Finder): prepares a
+  complete application draft — letter of intent or full application — for any
+  funder the human selects, in that funder's required format, with every figure
+  traced to the approved record and everything only a PI and institution can
+  supply flagged, never invented. It prepares; it never applies. Nothing it
+  produces leaves the workspace without the human's Gate 4 approval.
+
+The pipeline is now 15 stages with 12 roles. Both roles were exercised on a
+real approved proposal (a COPD trial) before release.
 
 ## Backtest-01 (first validation)
 
