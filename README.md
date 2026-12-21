@@ -30,8 +30,12 @@ most urgent. A second pack covers **cyber-defense technology scouting**.
    or to score an idea of yours. You hold every gate — nothing is published
    or sent without your approval.
 
-Other routes (any capable agent, or the engine as a design reference) are
-covered under **How to use it**, below.
+Not on Muse? The same install prompt also works on **ChatGPT** — tested in
+December 2026 on Tern, in the ChatGPT app, where the install prompt worked.
+It should work on other agentic AI platforms too, as long as the agent has
+a workspace, file access, and the ability to spawn sub-agents — those are
+the three things the engine needs. Other routes (any capable agent, or the
+engine as a design reference) are covered under **How to use it**, below.
 
 ## How it works
 
@@ -121,7 +125,10 @@ discovery cycle or score your idea. The skill carries the full engine.
 exactly this.)
 
 **Option B — with any capable agent.** Hand this repository to an AI agent
-that can spawn subagents, browse the literature, and write files. Start it at
+that can spawn subagents, browse the literature, and write files. The
+install prompt in **Quick start** has been tested on ChatGPT (Tern, in the
+ChatGPT app, December 2026) and worked there; other agentic platforms with
+a workspace, file access, and sub-agents should work the same way. Start it at
 `engine/pipeline.md` for batch discovery or
 `engine/pipeline-score-my-idea.md` to score a single hypothesis, then follow
 the role briefs in `engine/roles/`. The blackboard schema is in

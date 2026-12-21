@@ -94,7 +94,7 @@ pipeline stage until they give you an idea or a research direction.
 >   *"Generate hypotheses for [problem] in [field]."* It scouts the
 >   literature, generates hypotheses, and runs each through the same gauntlet.
 >
-> How it works: ten specialist roles argue over the idea on a shared
+> How it works: twelve specialist roles argue over the idea on a shared
 > blackboard, and you hold four gates — triage, protocol approval,
 > escalation calls, and publication. Nothing leaves the workspace without
 > your explicit say-so.
