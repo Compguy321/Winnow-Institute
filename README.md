@@ -31,7 +31,7 @@ most urgent. A second pack covers **cyber-defense technology scouting**.
    or sent without your approval.
 
 Not on Muse? The same install prompt also works on **ChatGPT** — tested in
-December 2026 on Tern, in the ChatGPT app, where the install prompt worked.
+December 2026 on Dot, in the ChatGPT app, where the install prompt worked.
 It should work on other agentic AI platforms too, as long as the agent has
 a workspace, file access, and the ability to spawn sub-agents — those are
 the three things the engine needs. Other routes (any capable agent, or the
@@ -126,7 +126,7 @@ exactly this.)
 
 **Option B — with any capable agent.** Hand this repository to an AI agent
 that can spawn subagents, browse the literature, and write files. The
-install prompt in **Quick start** has been tested on ChatGPT (Tern, in the
+install prompt in **Quick start** has been tested on ChatGPT (Dot, in the
 ChatGPT app, December 2026) and worked there; other agentic platforms with
 a workspace, file access, and sub-agents should work the same way. Start it at
 `engine/pipeline.md` for batch discovery or
